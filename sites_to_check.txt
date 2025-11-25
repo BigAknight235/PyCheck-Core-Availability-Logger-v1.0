@@ -1,0 +1,3 @@
+This file will be populated with status results every time website_checker.py is executed.
+
+Example entry format: [YYYY-MM-DD HH:MM:SS] URL: https://google.com | Result: Status Code: 200 (Success/Redirect)
